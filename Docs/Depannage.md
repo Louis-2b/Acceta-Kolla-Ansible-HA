@@ -37,7 +37,7 @@ Cette séquence a résolu le problème dans ce lab. Si l'erreur persiste : `dnf 
 Error response from daemon: manifest for quay.io/openstack.kolla/swift-base:2026.1-rocky-10 not found: manifest unknown
 ```
 
-**Cause.** L'étiquette n'existe pas sur quay.io. Pour Swift, aucune image n'est publiée pour la série 2026.1 (relevé du 08/10/2026), alors que les autres services le sont :
+**Cause.** L'étiquette n'existe pas sur quay.io. Pour Swift (support supprimé de Kolla-Ansible : déprécié puis retiré, `enable_swift` n'existe plus dans `stable/2026.1`), aucune image n'est publiée pour la série 2026.1 (relevé du 08/10/2026), alors que les autres services le sont :
 
 | Image | Étiquettes observées sur quay.io |
 |-------|----------------------------------|

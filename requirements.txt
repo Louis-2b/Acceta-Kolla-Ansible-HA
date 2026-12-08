@@ -1,0 +1,11 @@
+# Version de Kolla-Ansible utilisée par ce projet (série 2026.1, Rocky Linux 10).
+# Installation, dans un environnement virtuel :
+#   pip install -r requirements.txt
+#   kolla-ansible install-deps
+#
+# 22.2.0 = dernière étiquette de la série 2026.1 connue au 08/12/2026
+# (appartient bien à la branche stable/2026.1). Le lab a été installé avec la
+# branche mobile stable/2026.1 ; pour un déploiement reproductible, utilisez
+# une étiquette fixe et ne la changez qu'après essai sur le lab.
+ansible-core>=2.19,<2.21
+kolla-ansible @ git+https://opendev.org/openstack/kolla-ansible@22.2.0

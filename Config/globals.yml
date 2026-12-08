@@ -143,12 +143,11 @@ enable_cinder_backup: "no"
 # ++++++++++++++++++++++
 # Stockage objet (Swift)
 # ++++++++++++++++++++++
-# DÉSACTIVÉ : les images conteneur Swift ne sont pas publiées sur quay.io pour
-# la série 2026.1 (seule l'étiquette 2024.2-rocky-9 existe pour
-# swift-proxy-server), alors que les images nova-api et keystone existent bien
-# en 2026.1-rocky-10. Avec enable_swift: "yes", le déploiement chercherait des
-# images introuvables. Voir Docs/Depannage.md.
-enable_swift: "no"
+# NON DISPONIBLE : le déploiement de Swift a été déprécié dans Kolla-Ansible
+# (note de version "deprecate-swift", retrait annoncé pour 2025.2) et n'existe
+# plus dans stable/2026.1 : aucun rôle "swift" ni variable enable_swift. C'est
+# pourquoi les images Swift ne sont pas publiées pour 2026.1. Pour du stockage
+# objet, voir Ceph RGW (Docs/HA-Roadmap.md). Voir aussi Docs/Depannage.md.
 
 # ++++++++++++++++++++++++++++++
 # Gestion des secrets (Barbican)
@@ -164,7 +163,6 @@ enable_magnum: "yes"
 # DNS (Designate)
 # +++++++++++++++
 enable_designate: "yes"
-enable_designate_backend_bind9: "yes"
 designate_backend: "bind9"
 neutron_dns_domain: "tubie.ops."
 
