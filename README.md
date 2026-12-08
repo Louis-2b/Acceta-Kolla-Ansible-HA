@@ -1052,6 +1052,7 @@ Une fois le cloud validé, créez un **projet** par tenant, un utilisateur avec 
 |----------|---------|
 | [`Docs/Tenants.md`](Docs/Tenants.md) | Créer des projets, utilisateurs, quotas, réseaux, images et flavors pour vos tenants |
 | [`Docs/HA-Roadmap.md`](Docs/HA-Roadmap.md) | État réel de la HA, topologie cible, tests de panne, sauvegardes |
+| [`Docs/Images.md`](Docs/Images.md) | Fabriquer ses propres images avec `kolla-build` et un registre privé (production) |
 | [`Docs/Production.md`](Docs/Production.md) | Liste complète pour passer en production (décisions, matériel, réseau, Ceph, sécurité, sauvegardes, tests, exploitation) |
 | [`Docs/Images.md`](Docs/Images.md) | Fabriquer ses propres images avec `kolla-build` et un registre privé (production) |
 | [`Docs/Corrections.md`](Docs/Corrections.md) | Corrections apportées à la configuration, avec leurs sources, et points restant à vérifier |

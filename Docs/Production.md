@@ -134,6 +134,8 @@ Capacité Ceph utilisable : environ le **tiers** de la capacité brute avec 3 r�
 
 ## 5. Images conteneur et registre privé
 
+Procédure détaillée : [`Images.md`](Images.md).
+
 Les images de `quay.io/openstack.kolla` sont publiées « pour les tests » (d'où `--use-test-images`).
 
 - [ ] Hôte de construction dédié, avec Docker et espace disque suffisant
